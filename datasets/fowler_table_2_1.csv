@@ -1,0 +1,17 @@
+moving_code,fixed_code,moving_plate,fixed_plate,pole_lat,pole_lon,omega_1e_minus7_deg_yr,omega_deg_myr
+AFR,ANT,Africa,Antarctica,5.6,-39.2,1.3,0.13
+AFR,EUR,Africa,Eurasia,21.0,-20.6,1.2,0.12
+AFR,NAM,Africa,North America,78.8,38.3,2.4,0.24
+AFR,SAM,Africa,South America,62.5,-39.4,3.1,0.31
+AUS,ANT,Australia,Antarctica,13.2,38.2,6.5,0.65
+PAC,ANT,Pacific,Antarctica,-64.3,96.0,8.7,0.87
+SAM,ANT,South America,Antarctica,-86.4,139.3,2.6,0.26
+ARB,EUR,Arabia,Eurasia,24.6,13.7,5.0,0.50
+IND,EUR,India,Eurasia,24.4,17.7,5.1,0.51
+EUR,NAM,Eurasia,North America,62.4,135.8,2.1,0.21
+EUR,PAC,Eurasia,Pacific,61.1,-85.8,8.6,0.86
+PAC,AUS,Pacific,Australia,-60.1,-178.3,10.7,1.07
+NAM,PAC,North America,Pacific,48.7,-78.2,7.5,0.75
+COC,NAM,Cocos,North America,27.9,-120.7,13.6,1.36
+NAZ,PAC,Nazca,Pacific,55.6,-90.1,13.6,1.36
+NAZ,SAM,Nazca,South America,56.0,-94.0,7.2,0.72
